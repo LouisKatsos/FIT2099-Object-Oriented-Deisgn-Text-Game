@@ -1,0 +1,24 @@
+# Build output
+out
+
+# IntelliJ
+.idea
+*.iml
+
+# Mac OS
+.DS_Store
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# Hidden backup files
+*~
+.~*
+
+# Custom scripts
+scripts
+
+# JavaDocs
+docs/javadoc
+
